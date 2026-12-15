@@ -1,0 +1,13 @@
+[19:44:36] C1_alpha0.0 seed 0: macro-F1 0.9129 acc 0.9590 FAR 0.0121 (36.8s)
+[19:45:12] C1_alpha0.0 seed 1: macro-F1 0.9121 acc 0.9589 FAR 0.0122 (35.9s)
+[19:45:46] C1_alpha0.0 seed 2: macro-F1 0.9140 acc 0.9591 FAR 0.0122 (34.5s)
+[19:46:26] C1_alpha1.0 seed 0: macro-F1 0.9098 acc 0.9656 FAR 0.0173 (39.7s)
+[19:47:07] C1_alpha1.0 seed 1: macro-F1 0.9103 acc 0.9657 FAR 0.0171 (41.0s)
+[19:47:47] C1_alpha1.0 seed 2: macro-F1 0.9103 acc 0.9657 FAR 0.0172 (39.7s)
+[19:48:24] C3_dst_port seed 0: macro-F1 0.9493 acc 0.9860 FAR 0.0111 (37.9s)
+[19:49:05] C3_dst_port seed 1: macro-F1 0.9484 acc 0.9856 FAR 0.0109 (41.1s)
+[19:49:44] C3_dst_port seed 2: macro-F1 0.9474 acc 0.9855 FAR 0.0112 (38.3s)
+[19:50:00] C4_chi2 seed 0: macro-F1 0.3765 acc 0.7388 FAR 0.1236 (16.6s)
+[19:50:17] C4_chi2 seed 1: macro-F1 0.3852 acc 0.7398 FAR 0.1262 (17.1s)
+[19:50:34] C4_chi2 seed 2: macro-F1 0.3924 acc 0.7393 FAR 0.1262 (16.3s)
+[19:51:39] C2_leaky_S1 seed 0: macro-F1 0.4400

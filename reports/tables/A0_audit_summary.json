@@ -1,0 +1,41 @@
+{
+  "sha256": "4c582e07e55364c96877cd2b9b9ec848d46c9597ca661641c6d7424831e459b7",
+  "rows": 461043,
+  "columns": 45,
+  "sha256_matches_expected": true,
+  "imbalance_ratio": 287.6318312559923,
+  "distinct_vectors": 189338,
+  "dup_rate": 0.589326808996124,
+  "conflict_groups": 293,
+  "rows_in_conflict_groups": 40143,
+  "irreducible_accuracy": 0.9891441796101448,
+  "overlap_random_70_30": 0.6051925704742143,
+  "days_per_class": {
+    "normal": 5,
+    "backdoor": 1,
+    "ddos": 1,
+    "dos": 1,
+    "injection": 1,
+    "mitm": 1,
+    "password": 1,
+    "ransomware": 1,
+    "scanning": 1,
+    "xss": 1
+  },
+  "hours_per_class": {
+    "normal": 69,
+    "backdoor": 3,
+    "ddos": 1,
+    "dos": 1,
+    "injection": 2,
+    "mitm": 3,
+    "password": 2,
+    "ransomware": 2,
+    "scanning": 1,
+    "xss": 1
+  },
+  "time_range": [
+    "2019-04-02 09:45:58",
+    "2019-04-29 14:45:29"
+  ]
+}

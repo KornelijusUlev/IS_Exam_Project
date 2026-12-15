@@ -1,0 +1,9 @@
+rows,classes,proto,service,conn_state,duration,src_bytes,dst_bytes,src_pkts,dst_pkts
+79662,normal 79662,tcp,missing,OTH,0.0,0.0,0.0,0.0,0.0
+33856,normal 33856,udp,missing,S0,0.0,0.0,0.0,1.0,0.0
+15344,scanning 15344,tcp,missing,S0,0.0,0.0,0.0,1.0,0.0
+10261,xss 9791; ransomware 362; normal 60; injection 48,tcp,missing,SH,0.0,0.0,0.0,1.0,0.0
+6073,normal 6004; ransomware 64; xss 5,tcp,missing,SH,0.0,0.0,0.0,1.0,0.0
+3090,normal 3090,tcp,missing,OTH,0.0,0.0,0.0,0.0,1.0
+3070,ransomware 1425; xss 1128; password 210; normal 186; ddos 112; injection 8; dos 1,tcp,missing,S0,0.0,0.0,0.0,1.0,0.0
+2740,normal 2736; dos 4,tcp,missing,S0,0.0,0.0,0.0,1.0,0.0

@@ -1,0 +1,41 @@
+model,class,support,precision,recall,f1
+S3 DT (Dharini),normal,55077,0.9888,0.9679,0.9782
+S3 DT (Dharini),backdoor,4000,0.9951,0.9992,0.9972
+S3 DT (Dharini),ddos,4000,0.88,0.936,0.9071
+S3 DT (Dharini),dos,4000,0.9692,0.9678,0.9685
+S3 DT (Dharini),injection,4000,0.9772,0.944,0.9603
+S3 DT (Dharini),mitm,209,0.0824,0.89,0.1508
+S3 DT (Dharini),password,4000,0.9874,0.9822,0.9848
+S3 DT (Dharini),ransomware,4000,0.7588,0.5363,0.6284
+S3 DT (Dharini),scanning,1164,0.9013,0.9725,0.9355
+S3 DT (Dharini),xss,2550,0.8667,0.8953,0.8808
+S1 Chi2+SMOTE+XGB (Gad),normal,55077,0.9974,0.8437,0.9141
+S1 Chi2+SMOTE+XGB (Gad),backdoor,4000,0.4315,0.9905,0.6012
+S1 Chi2+SMOTE+XGB (Gad),ddos,4000,0.7972,0.8952,0.8434
+S1 Chi2+SMOTE+XGB (Gad),dos,4000,0.1565,0.1019,0.1183
+S1 Chi2+SMOTE+XGB (Gad),injection,4000,0.3005,0.874,0.4472
+S1 Chi2+SMOTE+XGB (Gad),mitm,209,0.0813,0.8565,0.1485
+S1 Chi2+SMOTE+XGB (Gad),password,4000,0.0,0.0,0.0
+S1 Chi2+SMOTE+XGB (Gad),ransomware,4000,0.7723,0.6647,0.7145
+S1 Chi2+SMOTE+XGB (Gad),scanning,1164,0.0038,0.0017,0.0024
+S1 Chi2+SMOTE+XGB (Gad),xss,2550,0.7098,0.549,0.604
+S1+ weighted XGB,normal,55077,0.9675,0.9865,0.9769
+S1+ weighted XGB,backdoor,4000,1.0,0.9997,0.9998
+S1+ weighted XGB,ddos,4000,0.9904,0.9834,0.9869
+S1+ weighted XGB,dos,4000,0.9931,0.9826,0.9878
+S1+ weighted XGB,injection,4000,0.9825,0.9654,0.9739
+S1+ weighted XGB,mitm,209,0.5872,0.8852,0.7059
+S1+ weighted XGB,password,4000,0.9922,0.9872,0.9897
+S1+ weighted XGB,ransomware,4000,0.7982,0.5923,0.68
+S1+ weighted XGB,scanning,1164,0.9604,0.9591,0.9598
+S1+ weighted XGB,xss,2550,0.9236,0.9268,0.9252
+S1-raw (post-hoc),normal,55077,0.971,0.9734,0.9722
+S1-raw (post-hoc),backdoor,4000,0.9992,0.9992,0.9992
+S1-raw (post-hoc),ddos,4000,0.9744,0.9487,0.9614
+S1-raw (post-hoc),dos,4000,0.986,0.9767,0.9813
+S1-raw (post-hoc),injection,4000,0.9452,0.9625,0.9538
+S1-raw (post-hoc),mitm,209,0.2356,0.9633,0.3786
+S1-raw (post-hoc),password,4000,0.9857,0.9838,0.9847
+S1-raw (post-hoc),ransomware,4000,0.8098,0.653,0.723
+S1-raw (post-hoc),scanning,1164,0.9237,0.9633,0.9431
+S1-raw (post-hoc),xss,2550,0.9068,0.9125,0.9096

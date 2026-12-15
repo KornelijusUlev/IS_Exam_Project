@@ -1,0 +1,21 @@
+[18:35:41] S3 forward selection step 1: +src_ip_bytes -> 0.5937
+[18:35:44] S3 forward selection step 2: +dst_bytes -> 0.6964
+[18:35:47] S3 forward selection step 3: +src_pkts -> 0.7153
+[18:35:50] S3 forward selection step 4: +src_bytes -> 0.7218
+[18:35:53] S3 forward selection step 5: +dst_ip_bytes -> 0.7288
+[18:35:53] S3 trial 0: macro-F1 0.6477 iters [None, None, None, None] (0s) {'max_depth': 12, 'min_samples_leaf': 83, 'criterion': 'gini', 'class_weight': 'balanced'}
+[18:35:53] S3 trial 1: macro-F1 0.7369 iters [None, None, None, None] (0s) {'max_depth': 11, 'min_samples_leaf': 183, 'criterion': 'entropy', 'class_weight': 'balanced'}
+[18:35:53] S3 trial 2: macro-F1 0.6233 iters [None, None, None, None] (0s) {'max_depth': 14, 'min_samples_leaf': 179, 'criterion': 'entropy', 'class_weight': None}
+[18:35:54] S3 trial 3: macro-F1 0.7393 iters [None, None, None, None] (0s) {'max_depth': 29, 'min_samples_leaf': 185, 'criterion': 'entropy', 'class_weight': 'balanced'}
+[18:35:54] S3 trial 4: macro-F1 0.6497 iters [None, None, None, None] (0s) {'max_depth': 12, 'min_samples_leaf': 194, 'criterion': 'gini', 'class_weight': 'balanced'}
+[18:35:54] S3 trial 5: macro-F1 0.6673 iters [None, None, None, None] (0s) {'max_depth': 36, 'min_samples_leaf': 137, 'criterion': 'gini', 'class_weight': 'balanced'}
+[18:35:54] S3 trial 6: macro-F1 0.6627 iters [None, None, None, None] (0s) {'max_depth': 25, 'min_samples_leaf': 99, 'criterion': 'entropy', 'class_weight': None}
+[18:35:55] S3 trial 7: macro-F1 0.4036 iters [None, None, None, None] (0s) {'max_depth': 4, 'min_samples_leaf': 50, 'criterion': 'gini', 'class_weight': 'balanced'}
+[18:35:55] S3 trial 8: macro-F1 0.7650 iters [None, None, None, None] (0s) {'max_depth': 35, 'min_samples_leaf': 17, 'criterion': 'entropy', 'class_weight': 'balanced'}
+[18:35:55] S3 trial 9: macro-F1 0.5214 iters [None, None, None, None] (0s) {'max_depth': 5, 'min_samples_leaf': 131, 'criterion': 'gini', 'class_weight': 'balanced'}
+[18:35:55] S3 trial 10: macro-F1 0.6848 iters [None, None, None, None] (0s) {'max_depth': 39, 'min_samples_leaf': 13, 'criterion': 'entropy', 'class_weight': None}
+[18:35:56] S3 trial 11: macro-F1 0.7465 iters [None, None, None, None] (0s) {'max_depth': 27, 'min_samples_leaf': 41, 'criterion': 'entropy', 'class_weight': 'balanced'}
+[18:35:56] S3 trial 12: macro-F1 0.7231 iters [None, None, None, None] (0s) {'max_depth': 29, 'min_samples_leaf': 1, 'criterion': 'entropy', 'class_weight': 'balanced'}
+[18:35:56] S3 trial 13: macro-F1 0.7465 iters [None, None, None, None] (0s) {'max_depth': 32, 'min_samples_leaf': 58, 'criterion': 'entropy', 'class_weight': 'balanced'}
+[18:35:56] S3 trial 14: macro-F1 0.6786 iters [None, None, None, None] (0s) {'max_depth': 40, 'min_samples_leaf': 25, 'criterion': 'gini', 'class_weight': 'balanced'}
+[18:35:56] S3: best OOF macro-F1 0.7650, rounds None, 17s

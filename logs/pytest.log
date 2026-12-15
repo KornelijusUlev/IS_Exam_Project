@@ -1,0 +1,27 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/claude/ton-iot-ids
+plugins: anyio-4.15.1, platformdirs-4.13.5
+collecting ... collected 18 items
+
+tests/test_data.py::test_D1_file_and_counts PASSED                       [  5%]
+tests/test_data.py::test_D2_label_equals_type_not_normal PASSED          [ 11%]
+tests/test_data.py::test_D3_excluded_columns_not_in_features PASSED      [ 16%]
+tests/test_metrics.py::test_T2_toy_metrics PASSED                        [ 22%]
+tests/test_metrics.py::test_logloss_example PASSED                       [ 27%]
+tests/test_metrics.py::test_chi2_example PASSED                          [ 33%]
+tests/test_metrics.py::test_class_weight_example PASSED                  [ 38%]
+tests/test_metrics.py::test_irreducible_accuracy PASSED                  [ 44%]
+tests/test_models.py::test_T3_can_overfit_500_rows PASSED                [ 50%]
+tests/test_models.py::test_L3_shuffled_labels_give_chance PASSED         [ 55%]
+tests/test_models.py::test_L4_s1_preprocessing_fitted_on_training_rows_only PASSED [ 61%]
+tests/test_models.py::test_T5_same_seed_same_predictions PASSED          [ 66%]
+tests/test_split.py::test_L1_no_group_in_dev_and_test PASSED             [ 72%]
+tests/test_split.py::test_every_class_in_test_and_inner_folds PASSED     [ 77%]
+tests/test_split.py::test_L2_only_evaluate_final_reads_test_indices PASSED [ 83%]
+tests/test_units.py::test_T1_clean_and_group_ids PASSED                  [ 88%]
+tests/test_units.py::test_greedy_folds_keep_groups_together PASSED       [ 94%]
+tests/test_units.py::test_bin_dst_port PASSED                            [100%]
+
+============================= 18 passed in 13.89s ==============================

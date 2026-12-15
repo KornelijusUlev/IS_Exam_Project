@@ -1,0 +1,11 @@
+class,dns_all_missing_pct,ssl_all_missing_pct,http_all_missing_pct,service_all_missing_pct,zero_duration_and_bytes_pct
+normal,71.4,99.8,99.9,56.0,52.9
+backdoor,100.0,100.0,100.0,99.3,0.0
+ddos,73.6,100.0,99.9,67.4,2.5
+dos,92.6,100.0,100.0,92.0,0.1
+injection,96.5,100.0,100.0,11.9,0.4
+mitm,47.1,100.0,100.0,14.8,0.7
+password,99.1,100.0,99.8,24.2,1.0
+ransomware,100.0,100.0,100.0,97.9,100.0
+scanning,97.1,100.0,100.0,96.8,76.8
+xss,93.0,100.0,100.0,70.8,55.8

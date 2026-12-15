@@ -1,0 +1,60 @@
+{
+  "n_errors": 2953,
+  "error_rate": 0.03557831325301205,
+  "errors_in_mixed_label_groups": {
+    "errors_pct": 78.9,
+    "correct_pct": 2.6
+  },
+  "all_dns_ssl_http_missing": {
+    "errors_pct": 91.5,
+    "correct_pct": 85.0
+  },
+  "zero_duration_and_bytes": {
+    "errors_pct": 80.2,
+    "correct_pct": 45.8
+  },
+  "rare_conn_state_lt1pct": {
+    "errors_pct": 50.8,
+    "correct_pct": 1.4
+  },
+  "errors_with_confidence_gt_0_9": 2126,
+  "mitm_false_negatives": 24,
+  "mitm_fn_predicted_as": {
+    "normal": 16,
+    "dos": 4,
+    "injection": 3,
+    "xss": 1
+  },
+  "top_confusions": [
+    {
+      "true": "ransomware",
+      "pred": "normal",
+      "count": 1631
+    },
+    {
+      "true": "normal",
+      "pred": "ransomware",
+      "count": 587
+    },
+    {
+      "true": "xss",
+      "pred": "normal",
+      "count": 134
+    },
+    {
+      "true": "injection",
+      "pred": "xss",
+      "count": 76
+    },
+    {
+      "true": "normal",
+      "pred": "xss",
+      "count": 65
+    },
+    {
+      "true": "normal",
+      "pred": "mitm",
+      "count": 43
+    }
+  ]
+}

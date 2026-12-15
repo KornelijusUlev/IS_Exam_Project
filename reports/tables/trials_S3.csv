@@ -1,0 +1,16 @@
+number,value,datetime_start,datetime_complete,duration,params_class_weight,params_criterion,params_max_depth,params_min_samples_leaf,user_attrs_iters,user_attrs_seconds,system_attrs_tpe:relative_params:0,state
+0,0.6477175254014108,2026-12-15 18:35:53.053518,2026-12-15 18:35:53.298904,0 days 00:00:00.245386,balanced,gini,12,83,"[None, None, None, None]",0.2,,COMPLETE
+1,0.736869987670073,2026-12-15 18:35:53.298955,2026-12-15 18:35:53.558672,0 days 00:00:00.259717,balanced,entropy,11,183,"[None, None, None, None]",0.3,,COMPLETE
+2,0.623251537869489,2026-12-15 18:35:53.558719,2026-12-15 18:35:53.803020,0 days 00:00:00.244301,,entropy,14,179,"[None, None, None, None]",0.2,,COMPLETE
+3,0.7393237609259651,2026-12-15 18:35:53.803058,2026-12-15 18:35:54.064201,0 days 00:00:00.261143,balanced,entropy,29,185,"[None, None, None, None]",0.3,,COMPLETE
+4,0.6496591042392129,2026-12-15 18:35:54.064243,2026-12-15 18:35:54.310337,0 days 00:00:00.246094,balanced,gini,12,194,"[None, None, None, None]",0.2,,COMPLETE
+5,0.6673293126747465,2026-12-15 18:35:54.310374,2026-12-15 18:35:54.566026,0 days 00:00:00.255652,balanced,gini,36,137,"[None, None, None, None]",0.3,,COMPLETE
+6,0.6626615417201869,2026-12-15 18:35:54.566061,2026-12-15 18:35:54.824373,0 days 00:00:00.258312,,entropy,25,99,"[None, None, None, None]",0.3,,COMPLETE
+7,0.40357255016105065,2026-12-15 18:35:54.824410,2026-12-15 18:35:55.031358,0 days 00:00:00.206948,balanced,gini,4,50,"[None, None, None, None]",0.2,,COMPLETE
+8,0.7650111101073506,2026-12-15 18:35:55.031394,2026-12-15 18:35:55.309081,0 days 00:00:00.277687,balanced,entropy,35,17,"[None, None, None, None]",0.3,,COMPLETE
+9,0.5213970921432111,2026-12-15 18:35:55.309118,2026-12-15 18:35:55.520120,0 days 00:00:00.211002,balanced,gini,5,131,"[None, None, None, None]",0.2,,COMPLETE
+10,0.6848449726973372,2026-12-15 18:35:55.520154,2026-12-15 18:35:55.784893,0 days 00:00:00.264739,,entropy,39,13,"[None, None, None, None]",0.3,"{""class_weight"": null, ""criterion"": ""entropy"", ""max_depth"": 39, ""min_samples_leaf"": 13}",COMPLETE
+11,0.746521848635057,2026-12-15 18:35:55.784932,2026-12-15 18:35:56.063829,0 days 00:00:00.278897,balanced,entropy,27,41,"[None, None, None, None]",0.3,"{""class_weight"": ""balanced"", ""criterion"": ""entropy"", ""max_depth"": 27, ""min_samples_leaf"": 41}",COMPLETE
+12,0.7230713758066933,2026-12-15 18:35:56.063865,2026-12-15 18:35:56.351463,0 days 00:00:00.287598,balanced,entropy,29,1,"[None, None, None, None]",0.3,"{""class_weight"": ""balanced"", ""criterion"": ""entropy"", ""max_depth"": 29, ""min_samples_leaf"": 1}",COMPLETE
+13,0.7464952185755043,2026-12-15 18:35:56.351500,2026-12-15 18:35:56.623806,0 days 00:00:00.272306,balanced,entropy,32,58,"[None, None, None, None]",0.3,"{""class_weight"": ""balanced"", ""criterion"": ""entropy"", ""max_depth"": 32, ""min_samples_leaf"": 58}",COMPLETE
+14,0.6785860958412969,2026-12-15 18:35:56.623844,2026-12-15 18:35:56.884373,0 days 00:00:00.260529,balanced,gini,40,25,"[None, None, None, None]",0.3,"{""class_weight"": ""balanced"", ""criterion"": ""gini"", ""max_depth"": 40, ""min_samples_leaf"": 25}",COMPLETE
